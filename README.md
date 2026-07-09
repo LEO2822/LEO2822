@@ -41,7 +41,7 @@ I've architected an enterprise AI Agent Studio with 6 production agents serving 
 
 | Project | What it does | Highlights |
 |---|---|---|
-| [ticket-classifier](https://github.com/LEO2822/ticket-classifier) | Fine-tuned Qwen3-0.6B with LoRA for retail-banking intent classification (26k tickets, ~27 intents) | 93.4% accuracy, 93.4% JSON-schema validity, local GGUF inference |
+| [ticket-classifier](https://github.com/LEO2822/ticket-classifier) | Fine-tuned Qwen3-0.6B with LoRA for retail-banking intent classification (26k tickets, ~27 intents) | 93.4% accuracy, 100% JSON-schema validity, local GGUF inference |
 | [rusty-agent-sdk](https://github.com/LEO2822/rusty-agent-sdk) | Rust-powered Python SDK for OpenAI-compatible generation and streaming, zero Python runtime dependencies | Multi-turn, JSON mode, token tracking, published open source |
 | [Slicematic](https://github.com/LEO2822/Slicematic) | Full-stack AI pizza ordering app with a recommendation engine and conversational ordering (SvelteKit, FastAPI, Supabase, pydantic-ai) | 74 tests, server-side trust boundary|
 | [fitness-tracker-app](https://github.com/LEO2822/fitness-tracker-app) | Full-stack fitness tracker with an AI coach backend | FastAPI, Alembic migrations, tested backend and frontend |
