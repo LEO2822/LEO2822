@@ -2,7 +2,7 @@
 
 **Forward Deployed Engineer / Applied AI Engineer** with 3+ years building client-facing AI systems from discovery to deployment: RAG, multi-agent orchestration, and LLM fine-tuning.
 
-Currently Sr. AI Consultant at **JMR Infotech**, where I architected SensAI, an enterprise AI Agent Studio with 6 production agents serving 50+ users. Also advancing through **FDE Academy's Forward Deployed Engineering program** (1st place, internal hackathon).
+I've architected an enterprise AI Agent Studio with 6 production agents serving 50+ users, shipped Text-to-SQL and document QA systems for clients, and taken LLM fine-tuning from dataset prep to low-latency local inference.
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?logo=linkedin&logoColor=white)](https://linkedin.com/in/mangeshkashid)
 [![Email](https://img.shields.io/badge/Email-manguss.kashid%40gmail.com-EA4335?logo=gmail&logoColor=white)](mailto:manguss.kashid@gmail.com)
@@ -43,8 +43,8 @@ Currently Sr. AI Consultant at **JMR Infotech**, where I architected SensAI, an 
 |---|---|---|
 | [ticket-classifier](https://github.com/LEO2822/ticket-classifier) | Fine-tuned Qwen3-0.6B with LoRA for retail-banking intent classification (26k tickets, ~27 intents) | 93.4% accuracy, 100% JSON-schema validity, local GGUF inference |
 | [rusty-agent-sdk](https://github.com/LEO2822/rusty-agent-sdk) | Rust-powered Python SDK for OpenAI-compatible generation and streaming, zero Python runtime dependencies | Multi-turn, JSON mode, token tracking, published open source |
-| [Slicematic](https://github.com/LEO2822/Slicematic) | Python-based automation tool built during the FDE Academy program | FDE Academy project |
-| [fitness-tracker-app](https://github.com/LEO2822/fitness-tracker-app) | Full-stack fitness tracker with an AI coach backend, built with FastAPI, Alembic migrations, and a dedicated frontend | FDE Academy project, tested backend |
+| [Slicematic](https://github.com/LEO2822/Slicematic) | Python-based automation tool | End-to-end build, shipped solo |
+| [fitness-tracker-app](https://github.com/LEO2822/fitness-tracker-app) | Full-stack fitness tracker with an AI coach backend | FastAPI, Alembic migrations, tested backend and frontend |
 
 ---
 
