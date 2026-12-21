@@ -1,8 +1,8 @@
 # Mangesh Kashid
 
-**Forward Deployed Engineer / Applied AI Engineer** with 3+ years building client-facing AI systems from discovery to deployment: RAG, multi-agent orchestration, and LLM fine-tuning.
+**Forward Deployed Engineer / Applied AI Engineer** with 5+ years building client-facing AI systems from discovery to deployment: RAG, multi-agent orchestration, and LLM fine-tuning.
 
-I've architected an enterprise AI Agent Studio with 6 production agents serving 50+ users, shipped Text-to-SQL and document QA systems for clients, and taken LLM fine-tuning from dataset prep to low-latency local inference.
+I've architected an enterprise AI Agent Studio with 6 production agents serving 5000+ users, shipped Text-to-SQL and document QA systems for clients, and taken LLM fine-tuning from dataset prep to low-latency local inference.
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?logo=linkedin&logoColor=white)](https://linkedin.com/in/mangeshkashid)
 [![Email](https://img.shields.io/badge/Email-manguss.kashid%40gmail.com-EA4335?logo=gmail&logoColor=white)](mailto:manguss.kashid@gmail.com)
